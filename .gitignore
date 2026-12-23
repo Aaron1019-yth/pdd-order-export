@@ -1,0 +1,22 @@
+# 订单数据——绝对不要提交
+*.csv
+*.xlsx
+*.xls
+买家订单_*
+*订单_*.csv
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# 打包产物
+*.zip
+*.crx
+*.pem

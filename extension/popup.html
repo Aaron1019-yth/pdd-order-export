@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 15px 16px 14px; width: 296px;
+    font: 12.5px/1.7 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #333; background: #fff;
+  }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  #state {
+    padding: 7px 10px; border-radius: 6px; font-size: 11.5px; margin-bottom: 11px;
+  }
+  .ok { background: #eef8f1; color: #1f7a4f; }
+  .bad { background: #fdf1ef; color: #c0392b; }
+  ol { margin: 0 0 12px; padding-left: 17px; color: #444; }
+  ol li { margin-bottom: 6px; }
+  b { color: #E02E24; }
+  .btn {
+    display: block; width: 100%; padding: 9px 0; border: 0; border-radius: 7px;
+    background: #E02E24; color: #fff; font-size: 12.5px; cursor: pointer;
+    font-family: inherit;
+  }
+  .btn:hover { background: #c8261d; }
+  .tip { margin-top: 10px; font-size: 11px; color: #999; line-height: 1.6; }
+</style>
+</head>
+<body>
+  <h1>pdd买家订单导出</h1>
+  <div id="state">检查登录状态…</div>
+
+  <ol>
+    <li>打开<b>订单页</b>（下面按钮直达）</li>
+    <li>点右下角红色<b>「拼」</b>圆球</li>
+    <li>点「① 抓取订单」→「② 导出 CSV」</li>
+  </ol>
+
+  <button class="btn" id="openOrders">打开我的订单页</button>
+  <div class="tip">导出的 CSV 在「下载」文件夹。右下角没红球就刷新一下页面。</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
